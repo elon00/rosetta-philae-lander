@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms rosetta_philae_lander_reentrancy_blocked
+#print axioms rosetta_philae_lander_underpaid_rejected
+#print axioms rosetta_philae_lander_zero_owner_rejected
+#print axioms rosetta_philae_lander_mint_preserves_cap
+#print axioms rosetta_philae_lander_mint_conserves_supply_diff
+end LeanVerify
